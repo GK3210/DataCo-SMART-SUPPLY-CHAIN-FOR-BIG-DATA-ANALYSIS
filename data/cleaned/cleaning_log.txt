@@ -1,0 +1,22 @@
+Raw shape: 180519 rows x 53 cols
+Fixed 3 rows where City/State/Zip/Street columns were shifted
+Longitude sign fixed on 96 rows; 131 unrecoverable lat/long set to blank
+Dropped 'Product Description': 100% empty
+Dropped 'Product Status': constant 0
+Dropped 'Order Zipcode': 86% empty
+Dropped 'Customer Email': masked (XXXXXXXXX)
+Dropped 'Customer Password': masked (XXXXXXXXX)
+Dropped 'Customer Street': PII, not needed for analysis
+Dropped 'Customer Fname': merged into customer_name
+Dropped 'Customer Lname': merged into customer_name
+Dropped 'Product Image': URL, no analytic value
+Dropped 'Benefit per order': identical to Order Profit Per Order
+Dropped 'Sales per customer': identical to Order Item Total
+Dropped 'Order Item Cardprod Id': identical to Product Card Id
+Dropped 'Product Category Id': identical to Category Id
+Dropped 'Order Customer Id': identical to Customer Id
+Dropped 'Order Item Product Price': identical to Product Price
+Dropped 'order date (DateOrders)': replaced by order_date
+Dropped 'shipping date (DateOrders)': replaced by shipping_date
+Cleaned shape: 180519 rows x 51 cols  -> DataCo_cleaned.csv
+Access logs: removed 3249 exact duplicate rows (469977 -> 466728)
